@@ -1,0 +1,8 @@
+streamlit
+pandas
+fpdf
+altair
+xlsxwriter
+openpyxl
+sqlalchemy
+psycopg2-binary
